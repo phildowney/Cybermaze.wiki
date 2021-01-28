@@ -14,3 +14,7 @@
 * Room transition - leaving a room to the right, panning the camera between to the rooms? fade transition? cut transition? Celeste style transition?
 * Static camera
 * load multiple rooms
+
+# Post MVP Ideas
+
+* Juice up the game w/ particle explosions on lock deletion
