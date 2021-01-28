@@ -19,4 +19,5 @@
 
 * Juice up the game w/ particle explosions on lock deletion
 * Consider randomly generating room backgrounds? 
-** Does this make replaying the game harder, landmarks will change
+* * Does this make replaying the game harder, landmarks will change
+* Better approach to grid vs 16:9 than pillarboxing
