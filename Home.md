@@ -18,3 +18,5 @@
 # Post MVP Ideas
 
 * Juice up the game w/ particle explosions on lock deletion
+* Consider randomly generating room backgrounds? 
+** Does this make replaying the game harder, landmarks will change
