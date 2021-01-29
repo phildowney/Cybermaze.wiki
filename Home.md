@@ -19,6 +19,17 @@
 * Static camera
 * load multiple rooms
 
+## TODO
+
+### Friday
+
+**Adam (plan) or others**
+
+* Using Tiled to come up with the editing plan and serialized format for laying out the rooms across the whole Map
+* Writing/expanding a deserializer in C#/unityland to load that data
+  * Tying it into the room/mazebuilder
+    * We need a consistent UUID for maze rooms between our rooms.json and our map.json (or between the structures in a single json file, etc.)
+
 # Post MVP Ideas
 
 * Juice up the game w/ particle explosions on lock deletion
