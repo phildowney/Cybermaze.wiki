@@ -50,3 +50,4 @@
 * Better approach to grid vs 16:9 than pillarboxing
 * Parallax scrolling for the background whatchamacallits
 * Ducklings to wander around in their respective rooms
+* Light up tiles you walk over
