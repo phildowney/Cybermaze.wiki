@@ -4,8 +4,8 @@
 
 # Art
 
-* Duck Player Sprite
-* Ducking Sprite
+* ~~Duck Player Sprite~~
+* ~~Ducking Sprite~~
 * Level backgrounds
 * Key sprites
 * Door sprites
@@ -14,9 +14,9 @@
 
 # Code
 
-* Rebinding movement to WASD/WASD + Arrows
-* Room transition - leaving a room to the right, panning the camera between to the rooms? fade transition? cut transition? Celeste style transition?
-* Static camera
+* ~~Rebinding movement to WASD/WASD + Arrows~~
+* ~~Room transition - leaving a room to the right, panning the camera between to the rooms? fade transition? cut transition? Celeste style transition?~~
+* ~~Static camera~~
 * load multiple rooms
 
 ## TODO
