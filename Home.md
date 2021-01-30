@@ -49,3 +49,4 @@
 * * Does this make replaying the game harder, landmarks will change
 * Better approach to grid vs 16:9 than pillarboxing
 * Parallax scrolling for the background whatchamacallits
+* Ducklings to wander around in their respective rooms
